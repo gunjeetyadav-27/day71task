@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+  background-color: rgb(12, 12, 12);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+.cards{
+  width: 100%;
+  height: 100%;
+
+  padding: 50px;
+
+  display: flex;          /* ✅ Important */
+  flex-wrap: wrap;        /* ✅ Next line */
+  gap: 25px;              /* ✅ Space between cards */
+
+  justify-content: center;
+  box-sizing: border-box; /* ✅ Padding work properly */
+}
+
+.card{
+  height: 400px;
+  width: 280px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: rgb(165, 160, 176);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px;
+}
+
+.banner{
+  height: 30%;
+  width: 100%;
+  padding: 5px;
+  position: relative;
+  border-radius: 10px;
+
+}
+.banner img{
+ height: 70px ;
+  width: 70px;
+  border-radius: 50%;
+  border: none;
+  position: absolute;
+  bottom: -50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+.full{
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  padding:  0px 5.0px;
+  width: 100%;
+  height: 70%;
+  justify-content: space-evenly;
+  
+  
+}
+
+/* .main-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.main-content img{
+  height: 70px ;
+  width: 70px;
+  border-radius: 50%;
+  border: none;
+} */
+
+
+h1{
+  text-align: center;
+  font-size: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+p{
+  text-align: center;
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.numbers{
+  /* box-shadow: 0px 0px 5px  black; */
+  width: 100%;
+  height: fit-content;
+  padding: 20px 25.0px;
+  background-color: rgb(63, 136, 137);
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  
+}
+.socials{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.socials h2{
+  font-size: 18px;
+  font-weight:720 ;
+}
+.socials h3{
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+.icons{
+  gap: 54px;
+  display: flex;
+  justify-content: center
+  /* align-items: center; */
+}
+
+.icons h3{
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  font-weight: 200;
+}
